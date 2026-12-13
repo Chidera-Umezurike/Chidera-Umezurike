@@ -28,24 +28,10 @@ Alongside my software development and website projects, I have practical experie
 
 ### 🎬 Video Editing & Multimedia
 
-- Editing and refining video content for digital projects.
-- Incorporating visual elements, transitions and multimedia components.
-- Creating engaging video content for online platforms and websites.
-- Preparing and optimising visual content for digital presentation.
-
 ### 📸 Photo Editing & Graphic Design
 
-- Photo editing and image enhancement using Adobe applications.
-- Creating digital graphics, visual assets and designs using Canva.
-- Developing creative visual content for websites and digital platforms.
-- Improving image presentation and consistency across digital projects.
 
 ### 🌐 Digital Design & Web Content
-
-- Creating and incorporating visual content into webpages and websites.
-- Designing engaging digital experiences using images, graphics and multimedia.
-- Combining technical and creative skills to improve website presentation and user experience.
-
 ---
 
 ## 🛠️ Tools & Technologies
